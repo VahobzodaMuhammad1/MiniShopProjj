@@ -1,0 +1,24 @@
+C:\Users\Shamsiddin\Desktop\.Net groups\.net 29 practice\OnlineShop\Domain\bin\Debug\net10.0\Domain.deps.json
+C:\Users\Shamsiddin\Desktop\.Net groups\.net 29 practice\OnlineShop\Domain\bin\Debug\net10.0\Domain.dll
+C:\Users\Shamsiddin\Desktop\.Net groups\.net 29 practice\OnlineShop\Domain\bin\Debug\net10.0\Domain.pdb
+C:\Users\Shamsiddin\Desktop\.Net groups\.net 29 practice\OnlineShop\Domain\obj\Debug\net10.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Shamsiddin\Desktop\.Net groups\.net 29 practice\OnlineShop\Domain\obj\Debug\net10.0\Domain.AssemblyInfoInputs.cache
+C:\Users\Shamsiddin\Desktop\.Net groups\.net 29 practice\OnlineShop\Domain\obj\Debug\net10.0\Domain.AssemblyInfo.cs
+C:\Users\Shamsiddin\Desktop\.Net groups\.net 29 practice\OnlineShop\Domain\obj\Debug\net10.0\Domain.csproj.CoreCompileInputs.cache
+C:\Users\Shamsiddin\Desktop\.Net groups\.net 29 practice\OnlineShop\Domain\obj\Debug\net10.0\Domain.dll
+C:\Users\Shamsiddin\Desktop\.Net groups\.net 29 practice\OnlineShop\Domain\obj\Debug\net10.0\refint\Domain.dll
+C:\Users\Shamsiddin\Desktop\.Net groups\.net 29 practice\OnlineShop\Domain\obj\Debug\net10.0\Domain.pdb
+C:\Users\Shamsiddin\Desktop\.Net groups\.net 29 practice\OnlineShop\Domain\obj\Debug\net10.0\ref\Domain.dll
+C:\Users\Shamsiddin\Desktop\.Net groups\.net 29 practice\OnlineShop\Domain\obj\Debug\net10.0\Domain.csproj.Up2Date
+C:\Users\Admin\Desktop\OnlineShop\OnlineShop\Domain\bin\Debug\net10.0\Domain.deps.json
+C:\Users\Admin\Desktop\OnlineShop\OnlineShop\Domain\bin\Debug\net10.0\Domain.dll
+C:\Users\Admin\Desktop\OnlineShop\OnlineShop\Domain\bin\Debug\net10.0\Domain.pdb
+C:\Users\Admin\Desktop\OnlineShop\OnlineShop\Domain\obj\Debug\net10.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\OnlineShop\OnlineShop\Domain\obj\Debug\net10.0\Domain.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\OnlineShop\OnlineShop\Domain\obj\Debug\net10.0\Domain.AssemblyInfo.cs
+C:\Users\Admin\Desktop\OnlineShop\OnlineShop\Domain\obj\Debug\net10.0\Domain.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\OnlineShop\OnlineShop\Domain\obj\Debug\net10.0\Domain.dll
+C:\Users\Admin\Desktop\OnlineShop\OnlineShop\Domain\obj\Debug\net10.0\refint\Domain.dll
+C:\Users\Admin\Desktop\OnlineShop\OnlineShop\Domain\obj\Debug\net10.0\Domain.pdb
+C:\Users\Admin\Desktop\OnlineShop\OnlineShop\Domain\obj\Debug\net10.0\ref\Domain.dll
+C:\Users\Admin\Desktop\OnlineShop\OnlineShop\Domain\obj\Debug\net10.0\Domain.csproj.Up2Date
